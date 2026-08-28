@@ -1,0 +1,10 @@
+<svg preserveAspectRatio="none" overflow="visible" style="display: block;" width="20" height="20" viewBox="0 0 20 20" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g id="Icon/Home-filled" clip-path="url(#clip0_0_1252)">
+<path id="Subtract" d="M9.2959 0.576647C9.70529 0.24147 10.2947 0.24147 10.7041 0.576647L18.1855 6.70165C18.7011 7.12372 19 7.75512 19 8.42137V17.7778C19 19.0051 18.0046 20.0005 16.7773 20.0005H14V11.1108C13.9998 10.4973 13.5022 10.0005 12.8887 10.0005H7.11133C6.49777 10.0005 6.00015 10.4973 6 11.1108V20.0005H3.22266C1.99537 20.0005 1.00002 19.0051 1 17.7778V8.42137C1 7.75512 1.29895 7.12372 1.81445 6.70165L9.2959 0.576647Z" fill="#16295A"/>
+</g>
+<defs>
+<clipPath id="clip0_0_1252">
+<rect width="20" height="20" fill="white"/>
+</clipPath>
+</defs>
+</svg>
